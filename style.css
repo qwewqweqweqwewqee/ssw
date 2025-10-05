@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0c10; 
+  color: #fff; 
+}
+
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+.site-header {
+  background: #000;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+}
+
+.logo span {
+  color: #00e6d7;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.nav a {
+  color: #cfeef0;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #00e6d7;
+}
+
+
+.hero {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.hero-image img {
+  max-width: 520px;
+  border-radius: 12px;
+}
+
+
+.section {
+  padding: 60px 0;
+  text-align: center;
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #0f1116;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+
+.btn {
+  display: inline-block;
+  background: #00e6d7;
+  padding: 12px 22px;
+  border-radius: 999px;
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+}
